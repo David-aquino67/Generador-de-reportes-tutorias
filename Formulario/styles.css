@@ -1,0 +1,68 @@
+body {
+    background: linear-gradient(120deg, #e8f5e9, #c8e6c9); /* Fondo con degradado verde claro */
+    font-family: 'Roboto', sans-serif;
+}
+
+.form-container {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+.form-container h2 {
+    color: #2e7d32; /* Verde institucional oscuro */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-container img {
+    display: block;
+    margin: 0 auto 20px;
+    width: 100px;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #2e7d32; /* Verde oscuro */
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    border: 1px solid #aed581; /* Borde verde claro */
+    padding-left: 45px; /* Espacio para los íconos */
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #81c784; /* Verde intermedio */
+    box-shadow: 0 0 5px rgba(129, 199, 132, 0.5); /* Resplandor verde */
+}
+
+.input-group-text {
+    background: #c8e6c9; /* Fondo verde claro */
+    border: 1px solid #aed581; /* Borde verde claro */
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+}
+
+.btn-primary {
+    background-color: #388e3c; /* Botón verde oscuro */
+    border-color: #2e7d32;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #2e7d32; /* Verde más oscuro al pasar el cursor */
+    border-color: #1b5e20;
+}
+
+.invalid-feedback {
+    font-size: 0.9rem;
+    color: #d32f2f; /* Rojo para mensajes de error */
+}

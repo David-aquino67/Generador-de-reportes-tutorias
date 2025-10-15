@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Tutorias</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome (para íconos) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="form-container">
+                <!-- Imagen Institucional -->
+                <img src="data:image/png;base64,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" alt="UTNAY" class="logo-institucion">
+                <h2 class="text-center mb-4">Registrar Tutoria</h2>
+                <form id="alumnoForm" class="needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label for="hora_inicio" class="form-label">Hora de Inicio:</label>
+                        <input type="time" class="form-control" id="hora_inicio" name="hora_inicio" required>
+                        <div class="invalid-feedback">Por favor, ingrese la hora de inicio.</div>
+                    </div>
+
+                    <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre:</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" maxlength="30" pattern="^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$" required>
+            <div class="invalid-feedback">Por favor, ingrese solo letras en el nombre.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="apellido_paterno" class="form-label">Apellido Paterno:</label>
+            <input type="text" class="form-control" id="apellido_paterno" name="apellido_paterno" maxlength="30" pattern="^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$" required>
+            <div class="invalid-feedback">Por favor, ingrese solo letras en el apellido paterno.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="apellido_materno" class="form-label">Apellido Materno:</label>
+            <input type="text" class="form-control" id="apellido_materno" name="apellido_materno" maxlength="30" pattern="^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$" required>
+            <div class="invalid-feedback">Por favor, ingrese solo letras en el apellido materno.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="carrera" class="form-label">Carrera:</label>
+            <select class="form-select" id="carrera" name="carrera" required>
+                <option value="">Seleccione una carrera</option>
+                <option value="Ingenieria en mantenimiento industrial">Ingenieria en mantenimiento industrial</option>
+                <option value="Ingenieria en mecatronica">Ingenieria en mecatronica</option>
+            </select>
+            <div class="invalid-feedback">Por favor, seleccione una carrera.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="grupo" class="form-label">Grupo:</label>
+            <input type="number" class="form-control" id="grupo" name="grupo" required>
+            <div class="invalid-feedback">Por favor, ingrese un número entero para el grupo.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="cuatrimestre" class="form-label">Cuatrimestre:</label>
+            <input type="number" class="form-control" id="cuatrimestre" name="cuatrimestre" required>
+            <div class="invalid-feedback">Por favor, ingrese un número entero para el cuatrimestre.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="motivo" class="form-label">Motivo:</label>
+            <select class="form-select" id="motivo" name="motivo" required>
+                <option value="">Seleccione un motivo</option>
+                <option value="Reprobacion">Reprobación</option>
+                <option value="Ausentismo">Ausentismo</option>
+                <option value="Problemas Economicos">Problemas Económicos</option>
+                <option value="Indisciplina">Indisciplina</option>
+                <option value="Falta de Atencion en Clases">Falta de Atención en Clases</option>
+                <option value="Problemas Familiares o Personales">Problemas Familiares o Personales</option>
+                <option value="Impuntualidad">Impuntualidad</option>
+                <option value="Falta de Compromiso">Falta de Compromiso</option>
+                <option value="Incumplimiento de Expectativas">Incumplimiento de Expectativas</option>
+                <option value="Otros">Otros</option>
+            </select>
+            <div class="invalid-feedback">Por favor, seleccione un motivo.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="punto_relevates_sesion" class="form-label">Puntos Relevantes de la Sesión:</label>
+            <textarea class="form-control" id="punto_relevates_sesion" name="punto_relevates_sesion" maxlength="300" required></textarea>
+            <div class="invalid-feedback">Por favor, ingrese los puntos relevantes de la sesión.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="compromisos_acuerdos" class="form-label">Compromisos y Acuerdos:</label>
+            <textarea class="form-control" id="compromisos_acuerdos" name="compromisos_acuerdos" maxlength="300" required></textarea>
+            <div class="invalid-feedback">Por favor, ingrese los compromisos y acuerdos.</div>
+        </div>
+
+        <div class="mb-3">
+            <label for="fecha" class="form-label">Fecha:</label>
+            <input type="date" class="form-control" id="fecha" name="fecha" required>
+            <div class="invalid-feedback">Por favor, seleccione la fecha.</div>
+        </div>
+                    <div class="mb-3">
+                        <label for="hora_salida" class="form-label">Hora de Salida:</label>
+                        <input type="time" class="form-control" id="hora_salida" name="hora_salida" required>
+                        <div class="invalid-feedback">Por favor, ingrese la hora de salida.</div>
+                    </div>
+
+        <button type="submit" class="btn btn-primary">Registrar Alumno</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script> <!-- Archivo JavaScript -->
+</body>
+</html>
